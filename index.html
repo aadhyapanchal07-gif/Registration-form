@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Form</title>
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="form-box">
+
+        <h2>Registration Form</h2>
+        <p>Create your account</p>
+
+        <form id="registerForm">
+
+            <!-- Full Name -->
+            <div class="input-box">
+                <i class="fa-solid fa-user"></i>
+                <input type="text"
+                id="fullname"
+                placeholder="Enter your Full Name"
+                required>
+            </div>
+
+            <!-- Email -->
+            <div class="input-box">
+                <i class="fa-solid fa-envelope"></i>
+                <input type="email"
+                id="email"
+                placeholder="Enter your Email"
+                required>
+            </div>
+
+            <!-- Password -->
+            <div class="input-box">
+                <i class="fa-solid fa-lock"></i>
+                <input type="password"
+                id="password"
+                placeholder="Enter Password"
+                required>
+            </div>
+
+            <!-- Gender -->
+            <div class="gender">
+
+                <label>Gender</label>
+
+                <div class="radio-group">
+
+                    <label>
+                        <input type="radio"
+                        name="gender"
+                        required>
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                        name="gender">
+                        Female
+                    </label>
+
+                    <label>
+                        <input type="radio"
+                        name="gender">
+                        Other
+                    </label>
+
+                </div>
+
+            </div>
+
+            <!-- Course -->
+	<div class="input-box">
+    <i class="fa-solid fa-graduation-cap"></i>
+
+    <select id="course" required>
+        <option value="">Select Course / Interest</option>
+        <option>BCA</option>
+        <option>BBA</option>
+        <option>B.Com</option>
+        <option>B.Sc</option>
+        <option>Computer Science</option>
+        <option>Web Development</option>
+        <option>Graphic Design</option>
+        <option>Digital Marketing</option>
+    </select>
+</div>
+
+
+            <button type="submit">
+                Register Now
+            </button>
+
+            <p id="message"></p>
+
+        </form>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
